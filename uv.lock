@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -270,7 +270,7 @@ wheels = [
 
 [[package]]
 name = "meshcore"
-version = "2.3.14"
+version = "2.3.22"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bleak" },
@@ -278,9 +278,9 @@ dependencies = [
     { name = "pycryptodome" },
     { name = "pyserial-asyncio-fast" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/45/c9/7a542153ae37be0c1d94702b5a4ef7a4263cc838f9aa1cbc0a0804c03adc/meshcore-2.3.14.tar.gz", hash = "sha256:7cdfb4fd89c490733ebe688791af1c90e0c1d1154dbc2d14844c7f02e018bb3c", size = 108037, upload-time = "2026-09-19T22:48:58.061Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/73/cf/192e87ad06b0d13bbc37eb368b6fb72aa0cc98ffabc21f6eff1f17151ced/meshcore-2.3.22.tar.gz", hash = "sha256:771886e5c25cb5ea973f4f975957e73e96f4329fbca1eb3916fac57c13335010", size = 126057, upload-time = "2026-11-29T18:40:25.934Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/db/46/ccd0cae4486ee5f93bdc3ed8603f04c6c39b4ed1639f9fc2610b72fe1a85/meshcore-2.3.14-py3-none-any.whl", hash = "sha256:f826110cd2f2efb3deb9c8011b4cc52763423c3f72843990c0167ced18ab6ecf", size = 67040, upload-time = "2026-09-19T22:48:56.647Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/3b/705e066582ba27e9a6e1f920e581bc979a4c87beef59fc695e5320b9cfa4/meshcore-2.3.22-py3-none-any.whl", hash = "sha256:b140eb4e4a7967040ec55f248d1ebc745007aa4a74cd28e049b41f5609cf0ba7", size = 74024, upload-time = "2026-11-29T18:40:24.42Z" },
 ]
 
 [[package]]
@@ -301,7 +301,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "meshcore", specifier = "==2.3.14" },
+    { name = "meshcore", specifier = "==2.3.22" },
     { name = "prometheus-client", specifier = ">=0.20" },
 ]
 
